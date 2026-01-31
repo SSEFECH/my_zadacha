@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+header, footer {
+    height: 50px;
+    background-color: blue;
+}
+
+section {
+    flex: 1;
+    display: flex;
+}
+
+aside {
+    width: 200px;
+    background-color: skyblue;
+}
+
+article {
+    flex: 1;
+    background-color: blueviolet;
+    padding: 10px;
+}
